@@ -10,97 +10,24 @@
 
 ---
 
-## 👨‍💻 About Me
+# 💫 About Me:
+I'm a software engineering student from Rajkot, Gujarat, India, passionate about learning programming and building useful web applications.<br><br>🌱 Currently learning React.js and Full-Stack Development<br>⚛️ Exploring React components, hooks, routing, and API integration<br>💡 Strengthening my problem-solving and Data Structures fundamentals<br>🗄️ Learning database concepts and SQL<br>🚀 Interested in building practical, real-world projects<br>🎯 Goal: Become a skilled Software Engineer
 
-I'm a software engineering student from Rajkot, Gujarat, India, passionate about learning programming and building useful web applications.
 
-- 🌱 Currently learning **React.js and Full-Stack Development**
-- ⚛️ Exploring React components, hooks, routing, and API integration
-- 💡 Strengthening my problem-solving and Data Structures fundamentals
-- 🗄️ Learning database concepts and SQL
-- 🚀 Interested in building practical, real-world projects
-- 🎯 Goal: Become a skilled Software Engineer
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jethvavishva21@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=jethvavishva21-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=jethvavishva21-ai&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=jethvavishva21-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🛠️ Skills & Technologies
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,js" alt="Programming Languages" />
-</p>
-
-### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" alt="Web Development" />
-</p>
-
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" alt="Database and Developer Tools" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=jethvavishva21-ai&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 Projects
-
-Here are some areas I'm exploring through hands-on practice and development.
-
-### ⚛️ React.js Projects
-- Practicing reusable components and props
-- Learning state management and React hooks
-- Working with routing and REST API operations
-
-### 🌐 Web Development Projects
-- Creating responsive web pages with HTML and CSS
-- Practicing JavaScript events and DOM manipulation
-- Building interactive front-end applications
-
-### ☕ Java Programming
-- Practicing object-oriented programming concepts
-- Solving programming exercises and improving logic
-- Learning core Java fundamentals
-
-<p>
-  <a href="https://github.com/jethvavishva21-ai?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
-  </a>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jethvavishva21-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jethvavishva21-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jethvavishva21-ai&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/jethvavishva21-ai">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:jethvavishva21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
-
-## 💡 My Philosophy
-
-> Learn consistently. Build with purpose. Improve every day.
-
-<p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
-  <br />
-  Feel free to explore my repositories and follow my learning journey.
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
